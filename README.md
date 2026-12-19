@@ -4,4 +4,4 @@ Aplikasi pencatatan produksi, stok, dan HPP Risol Durian. Data dikirim otomatis 
 
 - Buka di HP/PC: https://rkamu105-cmd.github.io/risol-entry/
 - iPhone/iPad: buka link di **Safari** → tombol **Bagikan** → **Tambahkan ke Layar Utama**.
-- Android: tersedia APK, atau buka link di Chrome → menu ⋮ → **Instal aplikasi**.
+- Android: unduh APK → [RisolEntry.apk](https://github.com/rkamu105-cmd/risol-entry/raw/main/RisolEntry.apk) (atau langsung dari situs: https://rkamu105-cmd.github.io/risol-entry/RisolEntry.apk), buka file, izinkan "Instal dari sumber ini", lalu Instal.
